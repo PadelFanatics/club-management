@@ -37,6 +37,10 @@ The first commercial version should prioritise:
 - optional Kick/VOD agent setup;
 - optional store link.
 
+## Advanced club features
+
+- [Live match and edited replay](../05-KICK-VOD-AGENT/kick-vod-agent.md#live-match-and-edited-replay) — planned add-on. Send all four players the Kick live link, then deliver the original and the edited YouTube match together in Padel Fanatics under **My Matches**. The club approves publishing and delivery.
+
 ## Known gaps
 
 Before production launch, verify:
