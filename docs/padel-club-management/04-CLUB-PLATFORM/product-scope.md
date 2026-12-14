@@ -37,9 +37,13 @@ The first commercial version should prioritise:
 - optional Kick/VOD agent setup;
 - optional store link.
 
+## Club registration and media choices
+
+At **Join club**, show a filming and documentation notice in the membership terms. Save [separate optional permissions](../05-KICK-VOD-AGENT/club-media-consent.md) for recording, Kick, edited YouTube replays, club promotion and paid ads. Show saved choices at full-game enrolment and let members change them from **My Club → Media & updates**. Membership stays available without media consent.
+
 ## Advanced club features
 
-- [Live match and edited replay](../05-KICK-VOD-AGENT/kick-vod-agent.md#live-match-and-edited-replay) — planned add-on. Send all four players the Kick live link, then deliver the original and the edited YouTube match together in Padel Fanatics under **My Matches**. The club approves publishing and delivery.
+- [Live match and edited replay](../05-KICK-VOD-AGENT/kick-vod-agent.md#live-match-and-edited-replay) — planned add-on. When all four players opt into updates and media permissions allow, send them the Kick live link, then deliver the original and the edited YouTube match together in Padel Fanatics under **My Matches**. The club approves publishing and delivery.
 
 ## Known gaps
 
