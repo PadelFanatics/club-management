@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.app.json",
+  "include": ["src/pilot/**/*.ts", "src/pilot/**/*.tsx", "src/vite-env.d.ts"],
+  "exclude": ["src/pilot/**/*.test.ts"]
+}
