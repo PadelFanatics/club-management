@@ -7,7 +7,12 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:pilot": "node --test tests/pilot-domain.test.mjs",
+    "test:pilot-db": "node --test tests/pilot-db.test.mjs",
+    "typecheck:pilot": "tsc -p tsconfig.pilot.json",
+    "lint:pilot": "eslint src/main.tsx src/legacy-main.tsx src/pilot",
+    "export:pilot": "node scripts/export-pilot-review.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.39.7",
